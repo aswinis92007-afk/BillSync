@@ -1,0 +1,155 @@
+/* ===== OVERLAY ===== */
+.authx-overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(5,5,10,0.75);
+  backdrop-filter: blur(12px);
+
+  z-index: 9999;
+}
+
+/* ===== CARD ===== */
+.authx-card {
+  width: 420px;
+  padding: 28px;
+
+  border-radius: 18px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(30,30,45,0.95),
+    rgba(15,15,25,0.98)
+  );
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+           0 30px 80px rgba(0,0,0,0.6),
+    0 0 40px rgba(127,90,240,0.25);
+
+  color: white;
+
+  animation: authx-pop 0.25s ease;
+}
+
+/* ===== HEADER ===== */
+.authx-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.authx-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* CLOSE BUTTON */
+.authx-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+
+  background: rgba(255,255,255,0.05);
+  border: none;
+
+  color: #aaa;
+  cursor: pointer;
+}
+
+.authx-close:hover {
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+/* ===== FORM ===== */
+.authx-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* FIELD */
+.authx-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.authx-field label {
+  font-size: 0.75rem;
+  color: #8A8A9A;
+  margin-bottom: 6px;
+}
+
+/* INPUT */
+.authx-field input {
+  width: 100%;
+  padding: 12px 14px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+
+  background: rgba(255,255,255,0.05);
+  color:white;
+
+  font-size: 0.9rem;
+}
+
+.authx-field input:focus {
+  outline: none;
+  border-color: #7F5AF0;
+  box-shadow: 0 0 12px rgba(127,90,240,0.3);
+}
+
+/* ===== ACTIONS ===== */
+.authx-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* BUTTONS */
+.authx-btn-primary,
+.authx-btn-ghost {
+  flex: 1;
+  padding: 12px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: none;
+}
+
+/* PRIMARY */
+.authx-btn-primary {
+  background: linear-gradient(135deg,#7F5AF0,#FF4ECD,#00C2FF);
+  color: white;
+}
+
+/* GHOST */
+.authx-btn-ghost {
+  background: rgba(255,255,255,0.05);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.authx-error {
+  color: #ff4d6d;
+  font-size: 0.8rem;
+  margin-top: -5px;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes authx-pop {
+  from {
+    transform: scale(0.9) translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
